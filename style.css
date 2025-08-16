@@ -1,0 +1,142 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    overflow: hidden;
+    background: linear-gradient(135deg, #1a2a6c, #b21f1f, #fdbb2d);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.form-container {
+    width: 90%;
+    max-width: 450px;
+    background: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(12px);
+    border-radius: 15px;
+    /* padding: 50px 60px 70px; */
+    padding: 40px 50px 50px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+}
+
+.form-container h1 {
+    font-size: 30px;
+    margin-bottom: 30px;
+    color: #fdbb2d;
+    position: relative;
+    letter-spacing: 1px;
+    text-align: center;
+}
+
+.form-container h1::after {
+    content: '';
+    width: 50px;
+    height: 3px;
+    background: #fdbb2d;
+    position: absolute;
+    bottom: -12px;
+    left: 50%;
+    transform: translateX(-50%);
+    border-radius: 3px;
+}
+
+.input-field {
+    display: flex;
+    align-items: center;
+    background: rgba(255, 255, 255, 0.15);
+    margin: 15px 0;
+    border-radius: 8px;
+    padding: 0 12px;
+    height: 45px;
+    position: relative;
+}
+
+.input-field i {
+    color: #fdbb2d;
+    font-size: 18px;
+    margin-right: 10px;
+    min-width: 20px;
+    text-align: center;
+}
+
+.input-field input {
+    flex: 1;
+    background: transparent;
+    border: none;
+    outline: none;
+    color: #fff;
+    font-size: 14px;
+}
+
+.input-field input::placeholder {
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.input-field span.error {
+    position: absolute;
+    bottom: 5px;
+    padding-right: 12px;
+    font-size: 12px;
+    color: rgb(255, 180, 180);
+    width: auto;
+    text-align: right;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 15px;
+    background: linear-gradient(135deg, #ff512f, #dd2476);
+    color: white;
+    font-weight: bold;
+    border-radius: 25px;
+    border: none;
+    height: 45px;
+    cursor: pointer;
+    transition: 0.3s;
+    box-shadow: 0 4px 10px rgba(255, 81, 47, 0.4);
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(255, 81, 47, 0.6);
+}
+
+.switch-btns {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+.switch-btns button {
+    width: 48%;
+    background: #777;
+    color: #ccc;
+}
+
+.switch-btns .active {
+    background: linear-gradient(135deg, #ff512f, #dd2476);
+    color: white;
+}
+
+#messageBox {
+    margin-top: 10px;
+    padding: 8px;
+    border-radius: 4px;
+}
+
+#messageBox.success {
+    background: #d4edda;
+    color: #155724;
+}
+
+#messageBox.error {
+    background: #f8d7da;
+    color: #721c24;
+}
